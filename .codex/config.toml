@@ -1,0 +1,4 @@
+[permissions.workspace-guarded.filesystem.":workspace_roots"]
+".git" = "write"
+".git/config" = "read"
+".git/hooks" = "read"
